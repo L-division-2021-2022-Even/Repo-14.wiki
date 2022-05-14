@@ -6,3 +6,5 @@
 |4|Bluettoth controlled pick and place robot ![](https://hackster.imgix.net/uploads/attachments/385171/robot_AQiWqKs7wA.JPG?auto=compress%2Cformat&w=1280&h=960&fit=max) |Ardinuo UNO,HC-05 BLuetooth module,7.4 Battery,Mini Breadboard,Jumper wires,NiMH Rechargeable Battery,2WD Smart robot car chassis kit,etc.|Adafruit motor shirld,bolts,2 DOF robotic arm with gripper and base,Soldering iron,screws,etc.|This module makes the equipments to puck and place using bluettoth connection and asusual program also.|https://create.arduino.cc/projecthub/ahmedibrrahim/bluetooth-controlled-pick-and-place-robot-992d06|
 
 
+
+
