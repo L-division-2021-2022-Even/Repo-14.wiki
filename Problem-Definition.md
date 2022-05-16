@@ -1,6 +1,6 @@
 ## 2.1 Questions and Answers
 
-|Sl.No|Questions|Answers|Objective|Functions|Constraints|
+|Sl.No|Questions|Answers|Objective|Function|Constraint|
 |-----|---------|-------|---------|---------|-----------|
 |1|What should be the lifting capacity of the bot?|200-300 grams|||Yes|
 |2|Should the bot be portable or fixed?|Portable|Yes|||
