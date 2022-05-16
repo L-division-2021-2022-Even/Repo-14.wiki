@@ -17,8 +17,8 @@
 |13|How should be the arm of the bot?|It can be anything, but it should perform the function of it|Yes|||
 |14|How should be the design of the base?|It should be model of any 4 wheel vehicle|Yes|||
 |15|Should it be child safe?|Yes|Yes|||
-|16|Should it notify, when battery gets low?|Yes|Yes|||
-|17|Should it notify,when the objects being picked are overweight?Not necessary|Yes|||
+|16|Should it notify, when battery gets low?|May or may not, it is optional for you |Yes|||
+|17|Should it notify, when the objects being picked are overweight? |Not necessary |Yes|||
 |18|What is the voltage range required for the operation of the bot?|4-6V|||Yes|
 |19|What kind of materials should be used for the chassis of the bot?|Plywoods,MDF boards,etc.|Yes|||
 |20|What is the main purpose of the bot?|To pick and place objects,in order to minimize the human efforts||Yes||
