@@ -1,4 +1,4 @@
-## TEAM INFORMATION
+#  TEAM INFORMATION
 | Sl.No | Student Name | Student USN | Roll No. | E-mail | Contact No. |
 |-------|--------------|-------------|----------|--------|-------------|
 1.| Shreya Patil | 01FE21BCS185 | 1201 | 01fe21bcs185@kletech.ac.in | 9480428768 |
