@@ -26,5 +26,4 @@
 
 
 ## 2.2 Problem Definition
-
-### A design of fully automatic Pick and Place bot which contains the features like  portable,rotating,rechargeable,child safer,user and cost friendly.The limitations of model should not weigh more than 2kgs,dimensions should be of 2ft * 2ft * 2ft and lifting capacity of the arm should be around 200-300 grams.The function of model to pick and place the small objects.
+### Design a fully automatic Pick and Place bot which is portable, user and cost friendly. The main purpose of the bot should be to pick and place small objects in order to minimize human efforts. The lifting capacity of the bot should be around 200-300 grams. The bot should not weigh more than 2kgs and should have dimensions of 2ft*2ft*2ft.
