@@ -14,7 +14,7 @@
 |10|Should the bot rotate?|Yes|Yes|||
 |11|Do you require this machine for multiple purpose?|No, only to pick and place||Yes||
 |12|Should the battery be rechargeable?|Yes|Yes|||
-|13|How should be the arm of the bot?|It can be anything,but it should perform the function of it|Yes|||
+|13|How should be the arm of the bot?|It can be anything, but it should perform the function of it|Yes|||
 |14|How should be the design of the base?|It should be model of any 4 wheel vehicle|Yes|||
 |15|Should it be child safe?|Yes|Yes|||
 |16|Should it notify, when battery gets low?|Yes|Yes|||
