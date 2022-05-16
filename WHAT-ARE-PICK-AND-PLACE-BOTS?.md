@@ -1,0 +1,1 @@
+Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates. Pick and place robots handle repetitive tasks while freeing up human workers to focus on more complex work.
