@@ -1,5 +1,4 @@
 
-##  PERTINENT INFORMATION GATHERING
 |SL. NO|EQUIPMENT|ELECTRICAL COMPONENTS|MECHANICAL COMPONENTS|MECHANISM/WORKING PRINCIPLE IDENTIFIED|LINKS|
 |------|---------|---------------------|---------------------|--------------------------------------|-----|
 |1|Pick and Place Robotic arm ![](https://thestempedia.com/wp-content/uploads/2017/09/Robotic-Arm.657.jpg)|Evive,Metal servo motor and accessories,Micro servo motor with accessories|1. Acrylic Part: Top inner bearing disc, outer bearing disc,etc., 2.Bearing, Bolts|This robotic arm is a four degree of freedom robotic arm capable of picking and placing small objects. With medium-sized links, the robotic arm can fit perfectly on your tabletop, use the clip to attach it to your table. With its help, you can reach to places ‘never explored’ on your table and get hold of things without moving an inch.|https://thestempedia.com/project/pick-place-robotic-arm/|
