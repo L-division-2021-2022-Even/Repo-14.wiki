@@ -6,6 +6,9 @@
 3.| Vinayak Suresh Bhajantri | 01FE21BEI028 | 1269 | 01fe21bei028@kletech.ac.in | 9945406179 |
 4.| Aniket Pujari | 01FE21BCS199 | 1215 | 01fe21bcs199@kletech.ac.in | 8197651305 |
 
+# NEED STATEMENT
+VM industry is in need of automatic **PICK AND PLACE BOTS** to ease the process.
+
 # WHAT ARE PICK AND PLACE BOTS?
 Pick and place robots are commonly used in modern manufacturing environments. Pick and place automation speeds up the process of picking up parts or items and placing them in other locations. Automating this process helps to increase production rates. Pick and place robots handle repetitive tasks while freeing up human workers to focus on more complex work.
 # APPLICATIONS OF PICK AND PLACE BOTS
