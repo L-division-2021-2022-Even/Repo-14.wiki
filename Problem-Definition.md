@@ -21,7 +21,7 @@
 |17|Should it notify, when the objects being picked are overweight? |Not necessary |Yes|||
 |18|What is the voltage range required for the operation of the bot?|4-6V|||Yes|
 |19|What kind of materials should be used for the chassis of the bot?|Plywoods,MDF boards,etc.|Yes|||
-|20|What is the main purpose of the bot?|To pick and place objects,in order to minimize the human efforts||Yes||
+|20|What is the main purpose of the bot?|To pick and place objects, in order to minimize human efforts||Yes||
 
 
 
