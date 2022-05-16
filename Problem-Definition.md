@@ -6,7 +6,7 @@
 |2|Should the bot be portable or fixed?|Portable|Yes|||
 |3|What should be the maximum weight of the bot?|Less than 2kgs|||Yes|
 |4|Should it be cost friendly?|Yes|Yes|||
-|5|How should be the motive parts of bot to be made of sprockets or normal wheels?|Normal wheels|Yes|||
+|5|Should the motive parts of bot are to be made of sprockets or normal wheels?|Normal wheels|Yes|||
 |6|Should bot be remote controlled or bluetooth controlled?|Bluetooth controlled|Yes|||
 |7|What should be the duration to complete the model?| 2 months |||Yes|
 |8|What kind of items to be picked by the bot?|Random small objects||Yes||
