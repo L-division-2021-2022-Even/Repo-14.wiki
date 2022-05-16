@@ -9,7 +9,7 @@
 |5|Motive parts of bot are to be made of sprockets or normal wheels?|Normal wheels|Yes|||
 |6|Should bot be remote controlled or bluetooth controlled?|Bluetooth controlled|Yes|||
 |7|What should be the duration to complete the model?| 2 months |||Yes|
-|8|What kind of items to be picked by the bot?|Random small objects||Yes||
+|8|What kind of items are to be picked by the bot?|Random small objects||Yes||
 |9|What should be the dimensions of the model?| 2ft * 2ft * 2ft|||Yes|
 |10|Should the bot rotate?|Yes|Yes|||
 |11|Do you require this machine for multiple purpose?|No,only for pick and place||Yes||
