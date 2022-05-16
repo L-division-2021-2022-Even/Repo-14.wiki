@@ -17,5 +17,6 @@ Pick and place robots are often used in manufacturing but are also used in appli
 4. Inspection – Pick and place robots used for inspection applications are equipped with advanced vision systems to pick up objects, detect anomalies and remove defective parts or items by placing them in a designated location.
 # BENEFITS OF PICK AND PLACE BOTS
 The primary benefits of pick and place robots are speed and consistency. Robots can be customized to meet specific production requirements, and they’re easily programmable so they can be used for multiple applications. While designs vary, pick and place robots are often small in size and lightweight, making them ideal for use in applications where space is limited.
-# Source: https://6river.com/what-is-a-pick-and-place-robot/#:~:text=Pick%20and%20place%20robots%20are,helps%20to%20increase%20production%20rates.
+
+Source: https://6river.com/what-is-a-pick-and-place-robot/#:~:text=Pick%20and%20place%20robots%20are,helps%20to%20increase%20production%20rates.
 
