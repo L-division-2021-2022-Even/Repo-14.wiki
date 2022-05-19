@@ -12,12 +12,12 @@
 |7 | Speed controlling | App access |
 |8 | Works on battery | Low battery alert|
 |9 | produces sound on overweight object | Notifies over weighing objects|
-|10 |   | Maneuvers the arm downward|
+|10 |it should be 180 degree rotating bot| Maneuvers the arm downward|
 |11 | strong balance to the ground | Chassis of the bot|
-|12 | water proof | stainless steel coated|
-|13 | high resistance to temperature | heat oil or furance coating|
-|14 | chargeable | it should have a charging slot|
-|15 | should have a cooling mechanism | 2 coller fans should be used|
-|16 | it should be compact | medium sized bot|
-|17 | it should be of less cost | the budget should be low|
+|12 | water resistant | stainless steel coated|
+|13 | high resistance to temperature | heat resistant oil or furance coating|
+|14 |  it should be chargeable | it should have a charging slot|
+|15 |  it should have a cooling mechanism | 2 coller fans should be used|
+|16 | it should be compact bot | medium sized bot|
+|17 | it should be of low cost | the budget should be low|
 
