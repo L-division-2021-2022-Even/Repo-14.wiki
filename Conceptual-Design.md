@@ -17,7 +17,7 @@
 |12 | Water resistant | Stainless steel coated|
 |13 | High resistance to temperature | Heat resistant oil or furnace coating|
 |14 |  It should be chargeable | It should have a charging slot|
-|15 |  It should have a cooling mechanism | 2 cooler fans should be used|
+|15 |  It should have a cooling mechanism | Application of cooler fans|
 |16 | It should be compact bot | Medium sized bot|
 |17 | It should be of low cost | The budget should be low|
 |18| it should use less power|it should be power efficient|
