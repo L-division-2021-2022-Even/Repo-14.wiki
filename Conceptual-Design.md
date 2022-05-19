@@ -20,4 +20,4 @@
 |15 |  it should have a cooling mechanism | 2 coller fans should be used|
 |16 | it should be compact bot | medium sized bot|
 |17 | it should be of low cost | the budget should be low|
-
+|18| it should use less power|it should be power efficient|
