@@ -1,7 +1,7 @@
 ## ACTIVITY 1:
 
 
-|Sl.No | Functions from User Perspective | Functions from Designer perspective |
+|Sl.No | Functions from User Perspective | Functions from Designer Perspective |
 |-------|---------------------------------|-------------------------------------|
 |1 | To hold the object | Random objects to be picked|
 |2 | To pick the object | Bluetooth controlled|
