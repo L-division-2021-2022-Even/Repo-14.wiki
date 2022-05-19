@@ -11,13 +11,13 @@
 |6 | Aesthetically pleasing | Stability of the robotic arm|
 |7 | Speed controlling | App access |
 |8 | Works on battery | Low battery alert|
-|9 | produces sound on overweight object | Notifies over weighing objects|
-|10 |it should be 180 degree rotating bot| Maneuvers the arm downward|
-|11 | strong balance to the ground | Chassis of the bot|
-|12 | water resistant | stainless steel coated|
-|13 | high resistance to temperature | heat resistant oil or furance coating|
-|14 |  it should be chargeable | it should have a charging slot|
-|15 |  it should have a cooling mechanism | 2 coller fans should be used|
-|16 | it should be compact bot | medium sized bot|
-|17 | it should be of low cost | the budget should be low|
+|9 | alerts when objects are overweight | Notifies over weighing objects|
+|10 |It should be 180 degree rotating bot| Maneuvers the arm downward|
+|11 | Strong balance to the ground | Chassis of the bot|
+|12 | Water resistant | Stainless steel coated|
+|13 | High resistance to temperature | Heat resistant oil or furnace coating|
+|14 |  It should be chargeable | It should have a charging slot|
+|15 |  It should have a cooling mechanism | 2 cooler fans should be used|
+|16 | It should be compact bot | Medium sized bot|
+|17 | It should be of low cost | The budget should be low|
 |18| it should use less power|it should be power efficient|
