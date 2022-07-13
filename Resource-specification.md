@@ -1,4 +1,4 @@
-# Motor Requirement
+# Motor Sizing
 We will be using 2 dc motors in our sprint 1 for "motion of our bot".
 
 ## REQUIRED FORMULAE
@@ -50,3 +50,6 @@ a) Moving Unit
 |F = M*A = 3.5 * 9.81 = 34.335N|
 |T=Fr = 34.335*0.039 = 1.3390kg-cm|
 |As the torque is 1.19 our desired motor is of 60 RPM
+# Adapter Sizing
+We have 3 DC motor of 12 volt and maximum current is 900 mA and 3 servo motors of 5 volt and maximum current is 300 mA
+### Factor of safety=1.4 
