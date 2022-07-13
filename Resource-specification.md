@@ -1,4 +1,4 @@
-##  Motor Sizing
+#  Motor Sizing
 We will be using 2 dc motors in our sprint 1 for "motion of our bot".
 
 ## REQUIRED FORMULAE
